@@ -1,0 +1,16 @@
+"motd_entries"
+{
+	"last_request_time"		"2026-12-26 21:38:54"
+	"last_request_language"		"english"
+	"130"
+	{
+		"post_time"		"2026-12-09 09:55:00"
+		"title_english"		"Merry Smissmas"
+		"text_english"		"Smissmas brings Stocking Stuffers for everyone, featured community maps, new community cosmetics, community Unusual effects, community taunts, and more weapons that can be festivized! Festivizers can be found as a random bonus when opening the Winter 2026 Cosmetic Case! Smissmas runs through January 7, 2027."
+		"url"		"http://www.teamfortress.com/post.php?id=297840"
+		"image"		"../backpack/crafting/winter2013_stocking_stuffer_large"
+		"header_type"		"0"
+		"header_english"		"News"
+		"header_icon"		"class_icons/filter_all_motd"
+	}
+}
