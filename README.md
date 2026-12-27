@@ -1,1 +1,1 @@
-# My TF Settings
+# My TF2 Settings
